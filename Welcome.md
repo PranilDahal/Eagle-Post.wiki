@@ -1,4 +1,4 @@
-**### Welcome to the SocialMediaApp wiki!**
+# Welcome to the SocialMediaApp wiki!
 
 ## So what is this project?
 -> The long-term purpose of this project is to develop a fully functional social media app that allows CSULA students to interact with each other.
