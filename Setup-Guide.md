@@ -12,6 +12,7 @@ To verify this, run "java -version". You should get:
 
 OR SOMETHING CLOSE.
 
+**If you are having issues, visit the [TROUBLESHOOT PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/SETUP-TROUBLESHOOT) to find solutions to common setup problems.**
 
 ***
 
@@ -42,6 +43,8 @@ I reccommend just changing it to **root** and **password** so that you don't hav
 **spring.datasource.password=password**
 
 
+**If you are having issues, visit the [TROUBLESHOOT PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/SETUP-TROUBLESHOOT) to find solutions to common setup problems.**
+
 ***
 
 
@@ -61,6 +64,8 @@ You should get something like:
     Default locale: en_US, platform encoding: Cp1252
     OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows" OR SOMETHING CLOSE
 
+
+**If you are having issues, visit the [TROUBLESHOOT PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/SETUP-TROUBLESHOOT) to find solutions to common setup problems.**
 
 ***
 
@@ -109,6 +114,8 @@ You will see a script named test.sql.
 Run that script **INSIDE** the acm database you just created.
 
 
+**If you are having issues, visit the [TROUBLESHOOT PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/SETUP-TROUBLESHOOT) to find solutions to common setup problems.**
+
 ***
 
 
@@ -124,5 +131,7 @@ Go to **localhost:8080/SetupTest**
 
 These urls should be functional. **The latter should return some values from the database.**
 
+
+**If you are having issues, visit the [TROUBLESHOOT PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/SETUP-TROUBLESHOOT) to find solutions to common setup problems.**
 
 ***
