@@ -19,7 +19,8 @@ OR SOMETHING CLOSE.
 ## STEP2 
 **MYSQL Setup:**
 You should have MYSQL setup in your machine. If you don't, then download it.
-For windows, you can get the installer from https://dev.mysql.com/downloads/windows/installer/. Install the developer package.
+
+For windows, you can get the **MSI installer** from https://dev.mysql.com/downloads/windows/installer/. Install the developer package.
 
 Get the latest version. 8.0+ is recommended.
 
