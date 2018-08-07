@@ -1,4 +1,4 @@
-
+# *****If none of the solutions here are helpful, message on the project channel in discord. We will help you figure out the solution to your problem.*****
 
 # JAVA Troubleshooting
 
