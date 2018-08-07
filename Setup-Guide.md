@@ -111,7 +111,13 @@ After that, go to _scr->main->resources->sql_ inside the project.
 
 You will see a script named test.sql.
 
-Run that script **INSIDE** the acm database you just created.
+Run that script **INSIDE** the acm database you just created. 
+
+**INSIDE the acm schema. MAKE SURE the acm schema is selected.**
+
+**If you're in workbench, _double click the acm schema on the left_. If you're in command line, run the command **
+
+`USE acm;`
 
 
 **If you are having issues, visit the [TROUBLESHOOT PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/SETUP-TROUBLESHOOT) to find solutions to common setup problems.**
