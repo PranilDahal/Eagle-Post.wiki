@@ -1,6 +1,10 @@
 _You are expected to know the basics of JAVA and MYSQL for working on this project. However, if you aren't too familiar with them, its not the end of the world. With help from us, you can easily learn and be able to contribute to the project._
 _Feel free to ask for help._
 
+
+### If you're unable to do a full setup with the help of this guide, come ask for help during the first meeting. We will help you out!! 
+
+
 ## STEP 1 
 **JDK setup:** 
 You should have JDK 8 or later installed in your system. It should also be in your PATH. 
