@@ -3,8 +3,12 @@ _Feel free to ask for help._
 
 ## STEP 1 
 **JDK setup:** 
-You should have JDK 8 or later installed in your system. It should also be in your PATH.
-To verify this, run "java -version". You should get:
+You should have JDK 8 or later installed in your system. It should also be in your PATH. 
+
+If you don't, set it up by following instructions on [Java 8 Setup Guide](https://github.com/calstatelaacm/SocialMediaApp/wiki/Java-8-Setup)
+
+
+To verify that java is setup, run "java -version". You should get:
 
     "java version "1.8.0_111"
     Java(TM) SE Runtime Environment (build 1.8.0_111-b14)
