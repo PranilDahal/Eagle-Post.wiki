@@ -15,7 +15,7 @@ While running `mvn package spring-boot:run` you might run into
 
 **No compiler is provided in this environment. Perhaps you are running on a JRE rather than a JDK?**
 
--> You don't have the correct Java folder in your PATH. You either have a JRE in the PATH, or you have both JRE and JDK in your PATH. Remove all the java folders from the PATH, and add the Java JDK to the PATH.
+-> You don't have the correct Java folder in your PATH. You either have a JRE in the PATH, or you have both JRE and JDK in your PATH. Remove all the java folders from the PATH, and add only the Java JDK to the PATH.
 
 
 ***
