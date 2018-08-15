@@ -145,7 +145,14 @@ From the project root directory (the place where you see Pom.xml), run the follo
 
 `mvn clean install` 
 
-This will take a long time. It basically cleans the project and creates a fresh build. It has to install all the npm packages and spring boot dependencies.
+**It is a heavy command; be careful while running it on a weak computer. `MAY OVERHEAT. MAY BURN. IDK. BE CAREFUL` **
+
+This will take a long time. 
+
+It basically cleans the project and creates a fresh build. 
+It has to install all the npm packages and spring boot dependencies that we need for the software 
+
+(`this only happens once`. After that, the packages will stay in your computer and the builds will get MUCH faster).
 
 After that, run: 
 
