@@ -24,8 +24,15 @@ OR SOMETHING CLOSE.
 
 ***
 
+## STEP 2
+**Clone the project from Github:**
+git clone https://github.com/calstatelaacm/SocialMediaApp.git
 
-## STEP2 
+
+***
+
+
+## STEP 3 
 **MYSQL Setup:**
 You should have MYSQL setup in your machine. If you don't, then download it.
 
@@ -56,7 +63,7 @@ I reccommend just changing it to **root** and **password** so that you don't hav
 ***
 
 
-## STEP 3
+## STEP 4
 **Maven setup:**
 Maven is downloadable as a zip file at http://maven.apache.org/download.cgi. 
 Only the binaries are required, so look for the link to apache-maven-{version}-bin.zip or apache-maven-{version}-bin.tar.gz.
@@ -76,15 +83,6 @@ You should get something like:
 **If you are having issues, visit the [TROUBLESHOOT PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/SETUP-TROUBLESHOOT) to find solutions to common setup problems.**
 
 ***
-
-
-## STEP 4
-**Clone the project from Github:**
-git clone https://github.com/calstatelaacm/SocialMediaApp.git
-
-
-***
-
 
 ## STEP 5
 **You are expected to have eclispe setup and java path configured inside eclipse in your machine.**
