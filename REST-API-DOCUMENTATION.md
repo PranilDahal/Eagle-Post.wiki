@@ -3,5 +3,29 @@
 
 GET - `http://localhost:8080/SSU/all` - Returns all the SSU objects that are in the database. ALL OF THEM.
 
-GET - `http://localhost:8080/SSU/{ssuId}` - Returns 1 SSU object with the specific {ssuId}. Example(http://localhost:8080/SSU/1)
+***
 
+GET - `http://localhost:8080/SSU/{ssuId}` - Returns 1 SSU object with the specific `{ssuId}`. 
+Example(http://localhost:8080/SSU/1)
+
+***
+
+POST - `http://localhost:8080/SSU/SSU` - Create a new SSU and update to database. 
+1. **Returns** the new **auto-generated unique ssuId** of the new SSU.
+2. The SSU must in the following JSON format: 
+
+The unique ID is automatically generated. `date_posted` must be `yyyy-MM-dd` format.
+
+{
+	
+        "title": "Testing POST Request",
+
+	"description": "HELLO You haven't created any collections yet. Postman Collections let you group related requests, 
+             making them easier to access and run.",
+
+	"date_posted": "2018-12-08"
+
+
+}
+
+***
