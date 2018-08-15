@@ -134,16 +134,35 @@ Run that script **INSIDE** the acm database you just created.
 
 
 ## STEP 8
+**Frontend Setup**
+Follow "instructions" in [here](https://github.com/calstatelaacm/SocialMediaApp/wiki/Frontend-Setup-Guide)
+
+
+***
+
+
+## STEP 9
 **Test you setup**
 From the project root directory (the place where you see Pom.xml), run the following command:
 
-`mvn clean package spring-boot:run`
+`mvn clean install` 
+
+This will take a long time. It basically cleans the project and creates a fresh build. It has to install all the npm packages and spring boot dependencies.
+
+After that, run: 
+
+`mvn --projects backend spring-boot:run`
+
+This will deploy the jar file from the backend (to localhost) which contains all the build files to run the app.
+
 
 Go to **localhost:8080**
 
 Go to **localhost:8080/SetupTest**
 
-These urls should be functional. **The latter should return some values from the database.**
+These urls should be functional. 
+
+**The former is the main website. The latter should return some values from the database.**
 
 
 **If you are having issues, visit the [TROUBLESHOOT PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/SETUP-TROUBLESHOOT) to find solutions to common setup problems.**
