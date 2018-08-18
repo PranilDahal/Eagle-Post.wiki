@@ -84,18 +84,8 @@ You should get something like:
 
 ***
 
+
 ## STEP 5
-**You are expected to have eclispe setup and java path configured inside eclipse in your machine.**
-
-`"mvn eclipse:eclipse"` in the project root directory.
-
-This will setup your project and create necessary eclipse files so you can work in eclipse.
-
-
-***
-
-
-## STEP 6
 **Open eclipse**
 _File->Import_
 
@@ -106,7 +96,7 @@ Import the project folder from whereever you cloned it at
 ***
 
 
-## STEP 7 
+## STEP 6 
 **MYSQL Configuration**
 Go to mysql workbench (or you can directly do it from the commandline/terminal) and run:
 
@@ -131,7 +121,7 @@ You will see a couple of scripts in there. RUN THEM ALL ONE AT A TIME (INSIDE TH
 ***
 
 
-## STEP 8
+## STEP 7
 **Frontend Setup**
 Follow "instructions" in [here](https://github.com/calstatelaacm/SocialMediaApp/wiki/Frontend-Setup-Guide)
 
@@ -139,7 +129,7 @@ Follow "instructions" in [here](https://github.com/calstatelaacm/SocialMediaApp/
 ***
 
 
-## STEP 9
+## STEP 8
 **Test you setup**
 From the project root directory (the place where you see Pom.xml), run the following command:
 
