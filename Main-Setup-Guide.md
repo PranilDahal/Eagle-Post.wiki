@@ -103,7 +103,6 @@ _Maven -> Existing maven projects_
 
 Import the project folder from whereever you cloned it at
 
-
 ***
 
 
@@ -115,11 +114,12 @@ Go to mysql workbench (or you can directly do it from the commandline/terminal) 
 
 After that, go to _scr->main->resources->sql_ inside the project.
 
-You will see a script named test.sql.
+You will see a couple of scripts in there. RUN THEM ALL ONE AT A TIME (INSIDE THE ACM DATABASE)
 
-Run that script **INSIDE** the acm database you just created. 
+***** INSIDE THE ACM DATABASE ***********
 
-**INSIDE the acm schema. MAKE SURE the acm schema is selected.**
+***MAKE SURE the acm schema is selected.***
+
 
 **If you're in workbench, _double click the acm schema on the left_. If you're in command line, run the command **
 
