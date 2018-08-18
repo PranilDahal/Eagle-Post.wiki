@@ -3,10 +3,29 @@
 
 GET - `http://localhost:8080/SSU/all` - Returns all the SSU objects that are in the database. ALL OF THEM.
 
+
 ***
 
 GET - `http://localhost:8080/SSU/{ssuId}` - Returns 1 SSU object with the specific `{ssuId}`. 
-Example(http://localhost:8080/SSU/1)
+Example(http://localhost:8080/SSU/1)  
+
+**EACH SSU HAS THE FOLLOWING JSON STRUCTURE**
+
+    
+{
+        
+        "ssuId": "1",
+
+        "title": "John's 21st Birthday",
+
+        "description": "The oldest classical Greek and Latin writing had little or no space between words and could be written in boustrophedon (alternating directions). Over time, text direction (left to right) became standardized, and word dividers and terminal punctuation became common. The first way to divide sentences into groups was the original paragraphos, similar to an underscore at the beginning of the new group",
+
+        "datePosted": "2012-01-01",
+
+        "id": "1"
+
+   }
+
 
 ***
 
