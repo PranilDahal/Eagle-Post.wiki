@@ -143,7 +143,7 @@ From the project root directory, run the following command:
 
 **It is a heavy command; be careful while running it on a weak computer. `MAY OVERHEAT. MAY BURN. IDK. BE CAREFUL` **
 
-This will take a long time. 
+This will take a long time. You might get an error for fsevents module (just ignore it)
 
 It basically cleans the project and creates a fresh build. 
 It has to install all the npm packages and spring boot dependencies that we need for the software 
