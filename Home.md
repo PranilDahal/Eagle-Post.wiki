@@ -1,6 +1,33 @@
 ##  (☞ﾟヮﾟ)☞ Welcome to the SocialMediaApp! ☜(ﾟヮﾟ☜) 
 
-### Browse through the list of wiki pages (ON THE RIGHT) for any information you need.
-
+### Browse through the list of wiki pages listed below for any information you need.
 
 ### If you have any questions, please visit http://acm.calstatela.edu/ for more information.
+
+***
+
+[FAQ](https://github.com/calstatelaacm/SocialMediaApp/wiki/FAQ)
+
+# Setup Guides
+
+[Java Setup](https://github.com/calstatelaacm/SocialMediaApp/wiki/Java-8-Setup)
+
+[Backend Setup](https://github.com/calstatelaacm/SocialMediaApp/wiki/Main-Setup-Guide)
+
+[Frontend Setup](https://github.com/calstatelaacm/SocialMediaApp/wiki/Frontend-Setup-Guide)
+
+[Setup Troubleshoot](https://github.com/calstatelaacm/SocialMediaApp/wiki/Setup-Troubleshoot)
+
+# Workflow
+
+[Using Git and Github](https://github.com/calstatelaacm/SocialMediaApp/wiki/Git-and-Github-Tutorial)
+
+[Efficient Coding](https://github.com/calstatelaacm/SocialMediaApp/wiki/How-to-work-on-this-project)
+
+# Documentation
+
+[Database](https://github.com/calstatelaacm/SocialMediaApp/wiki/DATABASE-DOCUMENTATION)
+
+[Objects and Entities](https://github.com/calstatelaacm/SocialMediaApp/wiki/OBJECTS-&-ENTITIES-DOCUMENTATION)
+
+[REST API](https://github.com/calstatelaacm/SocialMediaApp/wiki/REST-API-DOCUMENTATION)
