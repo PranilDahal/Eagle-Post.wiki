@@ -17,6 +17,6 @@
 
 ***
 
-### HUMAN USER TABLE
+### HUMAN USER TABLE:
 
 // to do
