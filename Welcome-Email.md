@@ -34,6 +34,6 @@ We will be using discord to discuss the software project. You can ask for help, 
 
 ***
 
-### If you have any questions, come join our discord and talk to us! Visit our [website](acm.calstatela.edu) for more information.
+### If you have any questions, come join our discord and talk to us! Visit our [website](http://acm.calstatela.edu/) for more information.
 
 ## Association for Computing Machinery - Cal State LA
