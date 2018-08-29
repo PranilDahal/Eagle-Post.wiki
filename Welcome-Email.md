@@ -26,7 +26,7 @@ We will be using discord to discuss the software project. You can ask for help, 
 ***
 
 ## In order to get extra credit:
-* **You will have to come to workshops (1 stap per workshop)**
+* **You will have to come to workshops (1 stamp per workshop)**
 * **You will have to stay the whole duration**
 * **You will have to contribute to the project**
 * **The stamp will be given based on the effort you put in, quality of code, and your active presence in the collaboration.**
