@@ -1,1 +1,0 @@
-# Objects and Ideas that are used in this software:
