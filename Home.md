@@ -28,6 +28,4 @@
 
 [Database](https://github.com/calstatelaacm/SocialMediaApp/wiki/DATABASE-DOCUMENTATION)
 
-[Objects and Entities](https://github.com/calstatelaacm/SocialMediaApp/wiki/OBJECTS-&-ENTITIES-DOCUMENTATION)
-
 [REST API](https://github.com/calstatelaacm/SocialMediaApp/wiki/REST-API-DOCUMENTATION)
