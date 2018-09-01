@@ -14,13 +14,13 @@ Example(http://localhost:8080/SSU/1)
     
 {
         
-        "ssuId": "1",
+        "ssuid": "1",
 
         "title": "John's 21st Birthday",
 
         "description": "The oldest classical Greek and Latin writing had little or no space between words and could be written in boustrophedon (alternating directions). Over time, text direction (left to right) became standardized, and word dividers and terminal punctuation became common. The first way to divide sentences into groups was the original paragraphos, similar to an underscore at the beginning of the new group",
 
-        "datePosted": "2012-01-01",
+        "dateposted": "2012-01-01",
 
         "id": "1"
 
@@ -42,7 +42,7 @@ The unique ID is automatically generated. `date_posted` must be `yyyy-MM-dd` for
 	"description": "HELLO You haven't created any collections yet. Postman Collections let you group related requests, 
              making them easier to access and run.",
 
-	"date_posted": "2018-12-08"
+	"dateposted": "2018-12-08"
 
 
 }
