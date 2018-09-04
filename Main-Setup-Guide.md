@@ -125,12 +125,6 @@ You will see a couple of scripts in there. RUN THEM ALL ONE AT A TIME (INSIDE TH
 **Frontend Setup**
 Follow "instructions" in [here](https://github.com/calstatelaacm/SocialMediaApp/wiki/Frontend-Setup-Guide)
 
-After that, run the following command IN THE ROOT DIRECTORY.
-
-`git update-index --assume-unchanged frontend/package-lock.json`
-
-This command will ignore the changes that will happend inside package-lock.json file.
-
 
 ***
 
