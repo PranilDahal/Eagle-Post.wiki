@@ -18,6 +18,8 @@
 
 [Setup Troubleshoot](https://github.com/calstatelaacm/SocialMediaApp/wiki/Setup-Troubleshoot)
 
+[MAC USERS HELP](https://github.com/calstatelaacm/SocialMediaApp/wiki/HEY-MAC-USERS)
+
 # Workflow
 
 [Using Git and Github](https://github.com/calstatelaacm/SocialMediaApp/wiki/Git-and-Github-Tutorial)
