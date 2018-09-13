@@ -43,3 +43,11 @@ You can start / stop MariaDB with the following
 **Make sure you put the username and password on the applications.properties file.**
 
 **YOU DONT NEED A WORKBENCH INSTALLED. YOU ARE MAC USERS. SUPERIOR HUMAN BEINGS.**
+
+After you start the server with "mysql.server start", open a client connection by using `mysql -u root -p`
+
+RUN: `CREATE SCHEMA acm;`
+
+RUN: `USE acm;`
+
+Then, Copy the contents of the setup sql script in side `backend->src->main->resources->sql` and Paste it on the terminal.
