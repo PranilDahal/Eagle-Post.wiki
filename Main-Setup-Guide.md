@@ -34,7 +34,9 @@ git clone https://github.com/calstatelaacm/SocialMediaApp.git
 
 ## STEP 3 
 **MYSQL Setup:**
-You should have MYSQL setup in your machine. If you don't, then download it.
+You should have MYSQL setup in your machine. If you don't, then download it. 
+
+## MAC USERS, LOOK AT [THIS PAGE](https://github.com/calstatelaacm/SocialMediaApp/wiki/HEY-MAC-USERS) for instructions on how to setup mysql on mac.
 
 For windows, you can get the **MSI installer** from https://dev.mysql.com/downloads/windows/installer/. Install the developer package.
 
