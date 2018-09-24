@@ -16,11 +16,13 @@ Run "which mysql" command:
 `which mysql` -> 
 `/usr/local/opt/mariadb@10.1/bin/mysql `
 
-Add the following to your bash_profile or profile file:
+Add the following three lines to your bash_profile or profile file:
 
 `export MYSQL_HOME="/usr/local/opt/mariadb@10.1"`
 
 `PATH="$MYSQL_HOME/bin:$PATH`
+
+`export PATH`
 
 Check which installation scrip you have, it should show following when you run "which mysql_install_db":
 
