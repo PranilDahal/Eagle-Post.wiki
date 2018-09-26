@@ -46,3 +46,13 @@ This will push the commit to github remote.
 ***
 
 After you're done pushing all the changes, create a pull request and add 2 reviewers.
+
+***
+
+Other github commands to keep in mind:
+
+`git status` - gives you current status of your repository
+
+`git checkout branchname` - switches you to another branch
+
+`git pull` - pulls latest changes in the current branch you're in
