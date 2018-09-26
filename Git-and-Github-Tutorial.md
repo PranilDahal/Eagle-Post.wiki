@@ -29,7 +29,7 @@ After you're done making changes,
 `git add . `
 
 This will add all your changes and makes it ready to commit.
-
+**Please make sure to check which files are being added. Don't add system files like .DS_Store, etc.**
 ***
 
 `git commit -m "{{a sentence describing what you did in this task}}"`
