@@ -56,3 +56,5 @@ Other github commands to keep in mind:
 `git checkout branchname` - switches you to another branch
 
 `git pull` - pulls latest changes in the current branch you're in
+
+`git update-index --assume-unchanged <file>` - to ignore all the changes you make to a file. Apply this to application.properties
