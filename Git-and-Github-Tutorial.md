@@ -50,7 +50,7 @@ STEP 8: After you're done pushing all the changes, create a pull request and add
 ***
 
 If your code review passes, go ahead and merge. 
-If your code review fails, go back to **step 4**. DONT CREATE A NEW BRANCH. Just make code changes, and commit+push again. In the same pull request. 
+If your code review fails, go back to **step 4**. DONT CREATE A NEW BRANCH. Just make code changes, and commit+push again. In the same branch/pull request.
 
 ***
 
