@@ -8,6 +8,8 @@
 
 [FAQ](https://github.com/calstatelaacm/SocialMediaApp/wiki/FAQ)
 
+[Important Dates](https://github.com/PranilDahal/SocialMediaApp/wiki/Important-Info)
+
 # Setup Guides
 
 [Java Setup](https://github.com/calstatelaacm/SocialMediaApp/wiki/Java-8-Setup)
