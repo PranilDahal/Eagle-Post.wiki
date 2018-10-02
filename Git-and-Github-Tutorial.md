@@ -38,7 +38,7 @@ Get the file path for xxxxxx from the `git status` output. Just copy and paste t
 
 ***
 
-STEP 7: do `git status` to make sure that only the necessary files are green colored.
+STEP 7: do `git status` AGAIN to make sure that only the necessary files are green colored.
 **Please make sure to check which files are being added. Don't add system files like .DS_Store, .settings, application.properties etc.**
 
 If a file that you DON'T want to push is colored green, 
