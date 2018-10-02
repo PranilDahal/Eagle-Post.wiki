@@ -13,7 +13,7 @@ No more code will be accepted into V1.0_Master after this date.
 
 ***
 
-## Upcoming Workshops: 
+## Upcoming Workshops (Fall 2018): 
 (Locations are subject to changes. You will be notified via email about each workshop about a week prior to the date)
 
 ### 10/9/2018 - Tuesday - KH C1069
