@@ -8,7 +8,7 @@
 
 [FAQ](https://github.com/calstatelaacm/SocialMediaApp/wiki/FAQ)
 
-[Important Dates](https://github.com/PranilDahal/SocialMediaApp/wiki/Important-Info)
+[Important Dates](https://github.com/PranilDahal/SocialMediaApp/wiki/Important-Info-Dates)
 
 # Setup Guides
 
