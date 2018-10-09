@@ -20,7 +20,7 @@ Add the following three lines to your bash_profile or profile file:
 
 `export MYSQL_HOME="/usr/local/opt/mariadb@10.1"`
 
-`PATH="$MYSQL_HOME/bin:$PATH`
+`PATH="$MYSQL_HOME/bin:$PATH"`
 
 `export PATH`
 
