@@ -48,3 +48,13 @@ The unique ID is automatically generated. `date_posted` must be `yyyy-MM-dd` for
 }
 
 ***
+
+POST http://localhost:8080/who/humansignin
+
+POST http://localhost:8080/who/humansignup
+
+DELETE http://localhost:8080/SSU/{ssuId}
+
+GET http://localhost:8080/SSU/byuser/{userid}
+
+GET http://localhost:8080/userdata/accountsettings/{userid}
