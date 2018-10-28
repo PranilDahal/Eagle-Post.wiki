@@ -58,3 +58,5 @@ DELETE http://localhost:8080/SSU/{ssuId}
 GET http://localhost:8080/SSU/byuser/{userid}
 
 GET http://localhost:8080/userdata/accountsettings/{userid}
+
+GET http://localhost:8080/userdata/publique/{userid}
