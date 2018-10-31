@@ -16,8 +16,9 @@ No more code will be accepted into V1.0_Master after this date.
 ## Upcoming Workshops (Fall 2018): 
 (Locations are subject to changes. You will be notified via email about each workshop about a week prior to the date)
 
-### 10/9/2018 - Tuesday - KH C1069
-### 10/23/2018 - Tuesday - KH C1069
-### 10/25/2018 - Thursday - KH D2076 - (makeup/optional - highly reccommended if you haven't finished your task by the submission deadline)
+### 10/9/2018 - Tuesday - KH C1069  (past)
+### 10/23/2018 - Tuesday - KH C1069  (past)
+### 10/25/2018 - Thursday - KH D2076 - (makeup/optional - highly reccommended if you haven't finished your task by the submission deadline) (past)
 ### 11/6/2018 - Tuesday - KH C1069
-### 11/8/2018 - Thursday - TBD
+### 11/8/2018 - Thursday - KH D2076
+### 11/13/2018 - Tuesday - TBD
