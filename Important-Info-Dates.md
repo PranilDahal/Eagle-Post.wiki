@@ -21,4 +21,4 @@ No more code will be accepted into V1.0_Master after this date.
 ### 10/25/2018 - Thursday - KH D2076 - (makeup/optional - highly reccommended if you haven't finished your task by the submission deadline) (past)
 ### 11/6/2018 - Tuesday - KH C1069
 ### 11/8/2018 - Thursday - KH D2076
-### 11/13/2018 - Tuesday - TBD
+### 11/13/2018 (End of Fall 2018 - ACM General Meeting) - Tuesday - TBD
