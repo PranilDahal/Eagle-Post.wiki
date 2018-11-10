@@ -30,6 +30,8 @@
 
 # Documentation
 
+[Workshop Slides](https://github.com/PranilDahal/SocialMediaApp/wiki/Workshop-Slides)
+
 [Database](https://github.com/calstatelaacm/SocialMediaApp/wiki/DATABASE-DOCUMENTATION)
 
 [REST API](https://github.com/calstatelaacm/SocialMediaApp/wiki/REST-API-DOCUMENTATION)
