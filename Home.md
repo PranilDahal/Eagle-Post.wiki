@@ -30,7 +30,7 @@
 
 # Documentation
 
-[Workshop Slides](https://github.com/PranilDahal/SocialMediaApp/wiki/Workshop-Slides)
+[Fall 2018 Workshop Slides](https://github.com/PranilDahal/SocialMediaApp/wiki/Workshop-Slides)
 
 [Database](https://github.com/calstatelaacm/SocialMediaApp/wiki/DATABASE-DOCUMENTATION)
 
