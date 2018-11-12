@@ -58,6 +58,7 @@ DELETE http://localhost:8080/SSU/{ssuId}
 GET http://localhost:8080/SSU/byuser/{userid}
 
 GET http://localhost:8080/userdata/accountsettings/{userid}
+{
 
 "Description" : "Gets user data except for the password"
 
@@ -70,5 +71,7 @@ GET http://localhost:8080/userdata/accountsettings/{userid}
 "Secret Code" : "secretCode"
 "User ID" : "userID"
 "User Name" : "userName"
+
+}
 
 GET http://localhost:8080/userdata/publique/{userid}
