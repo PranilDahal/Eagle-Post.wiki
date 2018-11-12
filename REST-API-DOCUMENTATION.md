@@ -59,4 +59,16 @@ GET http://localhost:8080/SSU/byuser/{userid}
 
 GET http://localhost:8080/userdata/accountsettings/{userid}
 
+"Description" : "Gets user data except for the password"
+
+"First Name : " "fname"
+"Last Name : "lname"
+"CIN" : "cin"
+"Phone Number:" "phoneNumber"
+"Birth Date" : "birthDate"
+"Email Address" : "emailAddress"
+"Secret Code" : "secretCode"
+"User ID" : "userID"
+"User Name" : "userName"
+
 GET http://localhost:8080/userdata/publique/{userid}
